@@ -1,0 +1,23 @@
+# Source files
+src/
+guidelines/
+public/
+assets/
+
+# Config files
+figma.config.json
+figma.config.example.json
+tailwind.config.js
+postcss.config.js
+vite.config.js
+eslint.config.js
+.gitignore
+.npmignore
+.env*
+
+# Documentation
+README.md
+
+# Build artifacts
+dist/
+node_modules/

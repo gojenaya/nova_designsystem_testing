@@ -1,0 +1,7 @@
+{
+  "codeConnect": {
+    "include": ["src/**/*.{tsx,jsx}"],
+    "parser": "react",
+    "interactiveSetupFigmaFileUrl": "REPLACE_WITH_YOUR_FIGMA_URL"
+  }
+}

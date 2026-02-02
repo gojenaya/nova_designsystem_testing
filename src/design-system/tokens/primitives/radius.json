@@ -1,0 +1,9 @@
+{
+  "radius-xs": 8,
+  "radius-sm": 12,
+  "radius-md": 16,
+  "radius-lg": 24,
+  "radius-xl": 32,
+  "radius-xxl": 40,
+  "radius-pill": 999
+}

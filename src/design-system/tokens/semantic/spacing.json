@@ -1,0 +1,18 @@
+{
+  "horizontal": {
+    "between-cards": "primitives.spacing.space-xs",
+    "between-chips": "primitives.spacing.space-xxs",
+    "screen-mobile": "primitives.spacing.space-xl",
+    "component-default": "primitives.spacing.space-xxs"
+  },
+  "vertical": {
+    "between-text": "primitives.spacing.space-xxs",
+    "image-bottom": "primitives.spacing.space-xxs",
+    "display-text-bottom": "primitives.spacing.space-xxs",
+    "text-to-component": "primitives.spacing.space-xxs",
+    "content-to-button": "primitives.spacing.space-lg",
+    "between-sections": "primitives.spacing.space-md",
+    "between-options": "primitives.spacing.space-xxs",
+    "component-default": "primitives.spacing.space-xxs"
+  }
+}

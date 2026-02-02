@@ -1,0 +1,10 @@
+{
+  "space-xxs": 16,
+  "space-xs": 20,
+  "space-md": 32,
+  "space-lg": 40,
+  "space-xl": 56,
+  "space-xxl": 64,
+  "space-xxxl": 120,
+  "space-xl4": 240
+}
